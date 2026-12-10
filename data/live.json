@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-10",
   "note": "Auto-updated from official sources; series absent here use curated values in js/data.js.",
   "series": {
     "unemployment": {
@@ -91,12 +91,11 @@
       "source": "CSO Monthly Unemployment (MUM01)"
     },
     "inflation": {
-      "value": "4.4%",
-      "delta": "+0.4pp",
-      "dir": "up",
-      "good": false,
+      "value": "4.3%",
+      "delta": "−0.2pp",
+      "dir": "down",
+      "good": true,
       "values": [
-        -0.4642,
         -0.3968,
         -0.3976,
         -1.0554,
@@ -173,9 +172,10 @@
         3.3623,
         3.6216,
         4.0606,
-        4.4205
+        4.4205,
+        4.2657
       ],
-      "updated": "2026 October",
+      "updated": "2026 November",
       "source": "CSO Consumer Price Index (CPM01), YoY"
     }
   }
